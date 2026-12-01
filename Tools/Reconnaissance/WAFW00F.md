@@ -1,0 +1,1 @@
+[WAFW00F](https://github.com/enablesecurity/wafw00f) allows one to identify and fingerprint Web Application Firewall (WAF) products protecting a website.

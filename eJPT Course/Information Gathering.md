@@ -1,5 +1,11 @@
 # Passive Reconnaissance
-this is the ==first step==. Basically gathering information about the target (within the scope)
+this is the ==first step==. Basically gathering information about the target (within the scope) ==🔴WITHOUT INTERACTING WITH THE TARGET==
 just go on the web and find public information about the target
 
-search the web for things or a checklist of what you would look for
+search the web for things or a checklist of what things you can look for during passive reconnaissance
+
+# Active Reconnaissance
+now you are Actively ==🟢INTERACTING with the target==
+like using tools that send traffic to the target like nmap and whatsoever 
+
+we usually do this after passive recon to minimize the visibility to the system because some systems may log this traffic

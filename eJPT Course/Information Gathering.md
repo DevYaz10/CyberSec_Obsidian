@@ -4,6 +4,11 @@ just go on the web and find public information about the target
 
 search the web for things or a checklist of what things you can look for during passive reconnaissance
 
+## useful information
+- whenever you're testing a website and find more than 1 iPv4 address this usually means that the website is using some kind of a proxy
+
+
+
 # Active Reconnaissance
 now you are Actively ==🟢INTERACTING with the target==
 like using tools that send traffic to the target like nmap and whatsoever 

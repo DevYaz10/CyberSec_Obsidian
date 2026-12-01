@@ -1,0 +1,1 @@
+[Netcraft](https://sitereport.netcraft.com/) is the same as [[whois]]

@@ -1,0 +1,1 @@
+it's a packaged tool in kali linux that enumerate the domain (you will find information about the registrar, emails, addresses, etc...) you could use it for phishing attacks or whatsoever you never know

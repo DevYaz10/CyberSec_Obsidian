@@ -7,7 +7,7 @@ search the web for things or a checklist of what things you can look for during 
 ## useful information
 - whenever you're testing a website and find more than 1 iPv4 address this usually means that the website is using some kind of a proxy
 - always check the robot.txt and sitemap.xml files (look up how to find it) because these files contains information for what pages  are allowed to appear on search engines and what not or other organizing information used by search engies (maybe you will find a secret admin page)
-
+- there are so many tools that are useful to do that (i.e. [[BuiltWith]] )
 
 
 # Active Reconnaissance

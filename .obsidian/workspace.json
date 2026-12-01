@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "eJPT Course/Roadmap.md",
+                "file": "eJPT Course/Information Gathering.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Roadmap"
+              "title": "Information Gathering"
             }
           }
         ],
@@ -270,8 +270,8 @@
   },
   "active": "f4e2a4b5386bb539",
   "lastOpenFiles": [
+    "eJPT Course/Guide.md",
     "eJPT Course/Information Gathering.md",
-    "eJPT Course/Roadmap.md",
     "Tools/Untitled.md",
     "eJPT Course",
     "Tools/Untitled 1.md",

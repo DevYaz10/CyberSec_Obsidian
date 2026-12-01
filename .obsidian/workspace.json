@@ -76,9 +76,23 @@
               "icon": "lucide-file",
               "title": "Information Gathering"
             }
+          },
+          {
+            "id": "f4e2a4b5386bb539",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "eJPT Course/Roadmap.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Roadmap"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -254,10 +268,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cc90893eb0abd400",
+  "active": "f4e2a4b5386bb539",
   "lastOpenFiles": [
-    "Tools/Untitled.md",
     "eJPT Course/Information Gathering.md",
+    "eJPT Course/Roadmap.md",
+    "Tools/Untitled.md",
     "eJPT Course",
     "Tools/Untitled 1.md",
     "Tools/whatweb.md",
@@ -296,7 +311,6 @@
     "Penetration Tester - Job Role Path - HTB/Getting Started/Pentesting Basics",
     "Penetration Tester - Job Role Path - HTB/Getting Started",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/evidence/data.md",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/evidence/credentials.md",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/evidence/Attachments",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence/Attachments",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence",

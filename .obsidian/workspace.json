@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools/Reconnaissance/Google Dorks (Hacking).md",
+                "file": "Tools/Reconnaissance/whois.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Google Dorks (Hacking)"
+              "title": "whois"
             }
           }
         ],
@@ -312,14 +312,14 @@
   },
   "active": "b313f8047aea4410",
   "lastOpenFiles": [
-    "Tools/Reconnaissance/Sublist3r.md",
-    "Tools/Reconnaissance/Google Dorks (Hacking).md",
-    "Tools/Reconnaissance/WAFW00F.md",
-    "Tools/Reconnaissance/DNSRecon.md",
     "Tools/Reconnaissance/Netcraft.md",
-    "Tools/Reconnaissance/whois.md",
-    "eJPT Course/Information Gathering.md",
+    "Tools/Reconnaissance/Google Dorks (Hacking).md",
+    "Tools/Reconnaissance/DNSRecon.md",
     "Tools/Reconnaissance/BuiltWith.md",
+    "eJPT Course/Information Gathering.md",
+    "Tools/Reconnaissance/Sublist3r.md",
+    "Tools/Reconnaissance/WAFW00F.md",
+    "Tools/Reconnaissance/whois.md",
     "Tools/Untitled.md",
     "Tools/Reconnaissance",
     "Tools/Reconnaissance/whatweb.md",

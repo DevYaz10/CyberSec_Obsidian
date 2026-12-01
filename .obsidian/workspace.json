@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools/whatweb.md",
+                "file": "eJPT Course/Information Gathering.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "whatweb"
+              "title": "Information Gathering"
             }
           }
         ],
@@ -257,6 +257,9 @@
   "active": "cc90893eb0abd400",
   "lastOpenFiles": [
     "Tools/Untitled.md",
+    "eJPT Course/Information Gathering.md",
+    "eJPT Course",
+    "Tools/Untitled 1.md",
     "Tools/whatweb.md",
     "Penetration Tester - Job Role Path - HTB/Getting Started/Pentesting Basics/Basic Tools.md",
     "Tools",
@@ -296,12 +299,9 @@
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/evidence/credentials.md",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/evidence/Attachments",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence/Attachments",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/scope.md",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/tools.md",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT - Copy/evidence",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT - Copy",
     "Untitled.canvas"
   ]
 }

@@ -11,3 +11,7 @@ Key Capabilities
 - **Reverse lookups & IP ranges:** Performs PTR lookups across CIDR blocks or IP ranges. 
 
 - **Additional discovery:** Supports DNSSEC NSEC zone walks, TLD expansion, cache snooping, certificate transparency (`crt.sh`) lookups, and Shodan netblock expansion. 
+  
+  
+
+for a better visual representation you 

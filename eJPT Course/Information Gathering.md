@@ -11,3 +11,7 @@ like using tools that send traffic to the target like nmap and whatsoever
 we usually do this after passive recon to minimize the visibility to the system because some systems may log this traffic and block the ip 
 
 search the web for things or a checklist of what things you can look for during Active  reconnaissance
+
+
+**Important Note:** ALWAYS document the results because you will need it later
+

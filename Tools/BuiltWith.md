@@ -1,0 +1,1 @@
+[BuiltWith](https://addons.mozilla.org/en-US/firefox/addon/builtwith/) a tool that shows what technologies are used in the website

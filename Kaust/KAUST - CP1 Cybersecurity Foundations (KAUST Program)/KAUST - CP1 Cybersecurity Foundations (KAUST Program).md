@@ -30,3 +30,7 @@ Information security involves protecting assets such as:
 - digital or physical data
 - other components that support information-related activities.
 
+information security covers 3 core scenarios
+- Information accessed by those who aren’t allowed to see it (Confidentiality)
+- Information being altered, updated, or deleted without consent (Integrity)
+- Information being unavailable when we need it (Availability)

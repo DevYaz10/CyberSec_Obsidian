@@ -54,4 +54,45 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 
 **Cybersecurity:** The protection of devices, services, and networks — and the information on them — from theft or damage.
 
+## Key attack terms
 
+**Adware:** Software that can display or download multiple unwanted pop-up adverts on your device. These pop-ups can come in many forms, such as banners or videos.  
+  
+**Robot network (botnet)**: A type of network infected with malware that's used to carry out cyberattacks in a remote environment.  
+  
+**Insider threat:** Someone who has either physical, privileged, or authorized access at work (such as employees, contractors, and associates), that abuses their power to intentionally harm or disrupt the organization.
+
+**Malicious software (malware)**: A type of software that is designed to disrupt or break computers, networks, and computer systems.
+
+**Phishing:** Untargeted mass emails asking for sensitive information (such as bank details) or encouraging recipients to visit a fake website.
+
+**Ransomware**: A type of malware that is designed to block access to data or computer systems until the victim pays a sum of money to the cybercriminal.  
+  
+**Social engineering:** The art of manipulating people into carrying out specific actions or divulging confidential information.
+
+**Trojan:** A type of malware, also known as a Trojan horse, that tricks its victims into thinking a malicious file, application, or piece of code is legitimate. Trojan viruses vary, but the most common types take control of a victim's device, steal data, or infect devices with malware.
+
+
+## Generic 'need to know' terms
+
+**Antivirus**: A type of software, also known as “anti-malware”, that's used to prevent, detect, and remove malware from a system.  
+  
+**Bugs:** An error or flaw which is usually found within a computer system, network, or hardware system. Bugs are what cause unexpected results and errors when using a device or system.
+
+**Cloud**: A shared computer and storage resource that's accessed remotely using the internet. Resources can include infrastructure, platform, or software services.
+
+**Dark web**: The dark side of the World Wide Web, which is accessible only by means of special software, allowing users and website operators to remain anonymous or untraceable.  
+  
+**Hacker:** An individual who attempts to gain unauthorized access to a computer or network system.
+
+**Encryption**: A secure method that increases the security of data using mathematical techniques, algorithms, and unique password keys. It ensures that any digital information is unreadable, except by the intended recipient.
+
+**Exploit**: A type of software or piece of code that's designed to take advantage of bugs or flaws in computer systems and applications. It's typically used for malicious purposes, such as installing multiple malware on a victim's device.
+
+**Firewall**: A piece of hardware or software that acts as a barrier between a device and internet traffic. It's designed to prevent unauthorized access to or from a network and to restrict malicious activities.
+
+**Internet of Things (IoT)**: A system of interconnected computer networks, devices, and machines that can send and receive data over a wireless network.  
+  
+**Patches:** Act as digital security band-aids, patches implement important security additions and are usually distributed when a bug has risen or to enhance security features.
+
+**Penetration testing (pentesting)**: A methodical process of discovering and probing defects in a network or software in order to investigate physical security measures and find any security flaws or weaknesses.

@@ -104,3 +104,9 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 - Implement privacy settings in all of your apps and websites
 
 
+# Social Engineering
+
+>[!quote] Social Engineering
+>any attempt to manipulate or deceive someone in order to gain something 
+
+

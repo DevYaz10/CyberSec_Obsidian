@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools/Reconnaissance/whois.md",
+                "file": "Kaust/KAUST - CP1 Cybersecurity Foundations (KAUST Program)/KAUST - CP1 Cybersecurity Foundations (KAUST Program).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "whois"
+              "title": "KAUST - CP1 Cybersecurity Foundations (KAUST Program)"
             }
           }
         ],
@@ -312,6 +312,10 @@
   },
   "active": "b313f8047aea4410",
   "lastOpenFiles": [
+    "Kaust/KAUST - CP1 Cybersecurity Foundations (KAUST Program)",
+    "Tools/Reconnaissance/whois.md",
+    "Kaust/KAUST - CP1 Cybersecurity Foundations (KAUST Program)/KAUST - CP1 Cybersecurity Foundations (KAUST Program).md",
+    "Kaust",
     "Tools/Reconnaissance/Netcraft.md",
     "Tools/Reconnaissance/Google Dorks (Hacking).md",
     "Tools/Reconnaissance/DNSRecon.md",
@@ -319,7 +323,6 @@
     "eJPT Course/Information Gathering.md",
     "Tools/Reconnaissance/Sublist3r.md",
     "Tools/Reconnaissance/WAFW00F.md",
-    "Tools/Reconnaissance/whois.md",
     "Tools/Untitled.md",
     "Tools/Reconnaissance",
     "Tools/Reconnaissance/whatweb.md",
@@ -350,14 +353,11 @@
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence/data.md",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence/credentials.md",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/tools.md",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/scans.md",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/logs.md",
     "Penetration Tester - Job Role Path - HTB/Getting Started/Pentesting Basics",
     "Penetration Tester - Job Role Path - HTB/Getting Started",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/EPT/evidence/Attachments",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence/Attachments",
     "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT/evidence",
-    "Penetration Tester - Job Role Path - HTB/Folder Structure/IPT",
     "Untitled.canvas"
   ]
 }

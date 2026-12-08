@@ -34,3 +34,8 @@ information security covers 3 core scenarios
 - Information accessed by those who aren’t allowed to see it (Confidentiality)
 - Information being altered, updated, or deleted without consent (Integrity)
 - Information being unavailable when we need it (Availability)
+
+
+# The Importance of Information Security and Cybersecurity
+
+ information security incidents can impact **you directly**, regardless of whether it's you or your employer that's targeted.

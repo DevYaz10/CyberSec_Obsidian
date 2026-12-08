@@ -118,3 +118,6 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 **Baiting** is when an attacker uses the false promise of an item or reward to manipulate a victim into clicking on an unsafe link or visiting a fake website.
 
 **quid pro quo:** the hacker pretends to help you — why? They know you're more likely to lower your guard if they've done something for you first.
+
+**tailgating**, which involves following you through an access point (such as a security door or gate) to reach a secure area. Coupled with **pre-texting** (such as the earlier hi-vis jacket example), it can be very effective.
+

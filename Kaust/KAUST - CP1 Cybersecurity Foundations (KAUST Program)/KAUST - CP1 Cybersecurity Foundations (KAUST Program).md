@@ -109,4 +109,12 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 >[!quote] Social Engineering
 >any attempt to manipulate or deceive someone in order to gain something 
 
+**Phishing** is a typical social engineering attack involving emails to coerce a victim into giving up their data or unleashing malware on their system.
 
+**Pretexting** involves creating a scenario that makes you more likely to help an attacker.
+
+**Impersonation** is another form of pre-texting. Attackers may call or email you pretending to be your bank, explaining that a fraudulent payment has been detected on your account, and request your PIN to protect it.
+
+**Baiting** is when an attacker uses the false promise of an item or reward to manipulate a victim into clicking on an unsafe link or visiting a fake website.
+
+**quid pro quo:** the hacker pretends to help you — why? They know you're more likely to lower your guard if they've done something for you first.

@@ -39,3 +39,19 @@ information security covers 3 core scenarios
 # The Importance of Information Security and Cybersecurity
 
  information security incidents can impact **you directly**, regardless of whether it's you or your employer that's targeted.
+
+According to a [Clark School study at the University of MarylandOpens in a new tab](https://eng.umd.edu/news/story/study-hackers-attack-every-39-seconds), cyberattacks take place every 39 seconds.
+
+
+
+# Information Security and Cybersecurity Terminology
+
+## Key cybersecurity terms
+
+**Cyberattack:** An offensive action with malicious intent that specifically targets computer networks, information systems, and devices.  
+  
+**Cybercrime:** Criminal offenses committed using the internet, computer networks, and other sorts of technology.
+
+**Cybersecurity:** The protection of devices, services, and networks — and the information on them — from theft or damage.
+
+

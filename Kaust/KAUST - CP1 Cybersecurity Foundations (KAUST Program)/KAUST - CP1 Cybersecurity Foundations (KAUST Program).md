@@ -121,3 +121,10 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 
 **tailgating**, which involves following you through an access point (such as a security door or gate) to reach a secure area. Coupled with **pre-texting** (such as the earlier hi-vis jacket example), it can be very effective.
 
+
+
+# Disposal of Device Information
+
+why is it important?, 2 reasons:
+- One is to prevent them from falling into the wrong hands (such as a malicious cyber actor).
+-  The other is to avoid information that's out of date or no longer required accidentally making its way back into an organization.

@@ -96,3 +96,6 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 **Patches:** Act as digital security band-aids, patches implement important security additions and are usually distributed when a bug has risen or to enhance security features.
 
 **Penetration testing (pentesting)**: A methodical process of discovering and probing defects in a network or software in order to investigate physical security measures and find any security flaws or weaknesses.
+
+
+# Privacy

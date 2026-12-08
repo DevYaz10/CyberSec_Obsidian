@@ -12,3 +12,21 @@
 - **Damage** is a bit more complex as it can surface in many ways. Usually, it will have at least some impact on a company’s (or individual’s) finances and reputation. Severe impacts affect a company’s ability to operate, which in extreme circumstances can put the livelihood and wellbeing of their employees and customers at risk.
 
 
+
+
+## Information Security vs Cybersecurity
+**Cybersecurity** ==covers threats and attacks from online criminals (cybercrimes)==, including targeted attempts to access, change, steal, or destroy information (or valuable assets such as hardware/software that hold information), as well as fraudulent activity.  
+  
+**Information security** ==covers not just cybersecurity but also the broader scope of protecting information (digital or physical)== from things like accidental loss or damage from inside a company. Loss examples include emailing sensitive information to the wrong person or leaving data printouts on a train. **(Basically an umbrella term and includes accidents)**
+
+
+Any actual loss or damage to information ==🔴(whether cyber-related or not)== is referred to as a **breach**
+
+
+# Information Security: Starting at the Beginning
+
+Information security involves protecting assets such as: 
+- devices 
+- digital or physical data
+- other components that support information-related activities.
+

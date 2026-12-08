@@ -99,3 +99,5 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 
 
 # Privacy
+Don't accept coockies
+

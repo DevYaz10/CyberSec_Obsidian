@@ -99,5 +99,8 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 
 
 # Privacy
-Don't accept coockies
+- Don't accept cookies
+- Be aware of what you post
+- Implement privacy settings in all of your apps and websites
+
 

@@ -128,3 +128,5 @@ According to a [Clark School study at the University of MarylandOpens in a new t
 why is it important?, 2 reasons:
 - One is to prevent them from falling into the wrong hands (such as a malicious cyber actor).
 -  The other is to avoid information that's out of date or no longer required accidentally making its way back into an organization.
+
+As a rule of thumb, any device that you think may contain or have previously contained any business or personal information must be returned to your IT team

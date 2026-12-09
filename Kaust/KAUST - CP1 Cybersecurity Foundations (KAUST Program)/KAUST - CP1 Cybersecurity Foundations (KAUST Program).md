@@ -130,3 +130,11 @@ why is it important?, 2 reasons:
 -  The other is to avoid information that's out of date or no longer required accidentally making its way back into an organization.
 
 As a rule of thumb, any device that you think may contain or have previously contained any business or personal information must be returned to your IT team
+
+
+# Physical Security
+
+don't leave your devices and their password on physical notes
+
+## USB chancer
+leaving USBs in 

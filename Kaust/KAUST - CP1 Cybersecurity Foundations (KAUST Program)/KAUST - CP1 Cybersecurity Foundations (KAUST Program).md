@@ -137,4 +137,13 @@ As a rule of thumb, any device that you think may contain or have previously con
 don't leave your devices and their password on physical notes
 
 ## USB chancer
-Attacker Leave an Infected USB in workplace, then working their plug it an a work laptop or any other device for any reason (curiosity, )
+Attacker Leave an Infected USB in workplace, then working their plug it an a work laptop or any other device for any reason (curiosity,  unsupervised inspection, etc...).
+
+if you ever see a left out usb hand it over to IT department 
+
+## Tailgater
+someone follows you to the company or trick u into opening the locked door for them
+
+
+## Data Hoarder
+after the attacker enters the company he look for left out notes or any un attended desktops

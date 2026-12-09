@@ -133,7 +133,6 @@ As a rule of thumb, any device that you think may contain or have previously con
 
 
 # Physical Security
-
 don't leave your devices and their password on physical notes
 
 ## USB chancer
@@ -147,3 +146,15 @@ someone follows you to the company or trick u into opening the locked door for t
 
 ## Data Hoarder
 after the attacker enters the company he look for left out notes or any un attended desktops
+
+
+# Privileged Access
+
+>[!quote] Privileged Access
+> Any special permissions or abilities you’ve been given to perform your role at work can be defined as privileged access.
+
+Privileged access is often associated with physical security.
+
+
+# Security On The Go
+

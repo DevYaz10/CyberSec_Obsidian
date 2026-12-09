@@ -137,4 +137,4 @@ As a rule of thumb, any device that you think may contain or have previously con
 don't leave your devices and their password on physical notes
 
 ## USB chancer
-leaving USBs in 
+Attacker Leave an Infected USB in workplace, then working their plug it an a work laptop or any other device for any reason (curiosity, )

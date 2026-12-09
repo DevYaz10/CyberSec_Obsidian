@@ -156,5 +156,3 @@ after the attacker enters the company he look for left out notes or any un atten
 Privileged access is often associated with physical security.
 
 
-# Security On The Go
-

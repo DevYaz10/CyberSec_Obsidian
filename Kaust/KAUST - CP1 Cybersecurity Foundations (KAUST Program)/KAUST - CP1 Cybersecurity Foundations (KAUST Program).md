@@ -166,3 +166,10 @@ There are three main teams that are usually responsible for these plans:
 - Computer security incident response team (CSIRT)
 - Computer emergency response team (CERT)
 - Security operations center (SOC)
+
+
+# Personal Devices in the Workplace
+
+- **Bring your own device** (BYOD) refers to employees within an organization being allowed to use their personal devices for work
+- **choose your own device** (CYOD) policy gives employees the option to choose from a list of pre-approved devices.
+- **mobile device management** (MDM):  manage and maintain devices used for work and prevent the violation of company policy.

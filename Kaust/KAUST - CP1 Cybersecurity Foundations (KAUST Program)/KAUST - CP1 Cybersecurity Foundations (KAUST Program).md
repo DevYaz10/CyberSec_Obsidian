@@ -173,3 +173,45 @@ There are three main teams that are usually responsible for these plans:
 - **Bring your own device** (BYOD) refers to employees within an organization being allowed to use their personal devices for work
 - **choose your own device** (CYOD) policy gives employees the option to choose from a list of pre-approved devices.
 - **mobile device management** (MDM):  manage and maintain devices used for work and prevent the violation of company policy.
+
+
+# Business Continuity 101: Understanding Risks and Impacts
+
+### What are business threats?
+Business threats are potential events or situations that can negatively impact your business’s operations.
+
+### Types of threats
+- **Natural disasters:** These include earthquakes, floods, hurricanes, tornadoes, and other weather-related events. 
+
+- **Technological threats:** This category covers a wide range of issues, including cybersecurity attacks (such as malware, ransomware, and data breaches), system failures, and data loss.
+
+- **Human threats:** These are caused by individuals and can be intentional (like theft, vandalism, terrorism, insider threats) or unintentional (human error, accidents).
+
+- **Health-related threats:** Pandemics like COVID-19, seasonal flu outbreaks, or other health crises can significantly impact workforce availability and productivity.
+
+- **Supply chain disruptions:** These occur when a key supplier or partner faces an issue that impacts their ability to deliver goods or services. This can be due to **various reasons**, including ==natural disasters, economic instability, or transportation issues.==
+
+- **Legal and regulatory threats:** Changes in laws, regulations, or compliance requirements can pose threats to businesses.
+
+- **Economic and financial threats:** Economic downturns, market volatility, and financial crises can threaten a company’s financial stability. 
+
+- **Political and global threats:** Political instability, international conflicts, and changes in trade policies can impact global operations. 
+
+- **Reputational threats:** Events that damage a company’s reputation.
+
+
+## Business impact analysis (BIA)
+
+1. **Setting the stage:** The leadership team at Immersive Inc. starts by defining the scope of the BIA. It wants to understand how various disruptions could affect its business units across different geographical locations.
+
+2. **Identifying key business processes:** The next step is identifying critical business processes across the company. For Immersive Inc., these include manufacturing processes, supply chain logistics, customer service operations, and online sales platforms.
+
+3. **Assessing impact over time:** The BIA team assesses the potential impact of these **processes being disrupted**. It considers various scenarios, like a cyberattack that takes down its online sales platform or a natural disaster impacting manufacturing. It then analyzes how the impact of these disruptions might increase over time – from hours to weeks.
+
+4. **Determining recovery priorities:** Not all processes are equally critical. The team ranks them based on their importance to business operations and revenue generation. For instance, maintaining the online sales platform might be more critical in the short term than some manufacturing processes.
+
+5. **Resource requirements:** The team identifies the resources needed to resume critical operations during a disruption. This includes personnel, technology, information, facilities, and other essential elements.
+
+6. **Developing recovery strategies:** With this information, Immersive Inc. develops strategies to minimize the impact of disruptions. For example, it might set up an alternate supply chain route or a backup data center.
+
+7. **Communication and training:** Finally, Immersive Inc. communicates the findings of the BIA to relevant stakeholders, including employees, and integrates these insights into their broader business continuity plans. It also conducts training sessions to ensure everyone understands their role in these plans.

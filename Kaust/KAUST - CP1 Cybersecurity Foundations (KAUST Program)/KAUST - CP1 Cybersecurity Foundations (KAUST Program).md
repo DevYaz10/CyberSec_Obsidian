@@ -156,3 +156,13 @@ after the attacker enters the company he look for left out notes or any un atten
 Privileged access is often associated with physical security.
 
 
+
+# Incident Response in the Workplace
+
+Every company should have an incident response plan in place to manage situations and minimize damage, recovery time, and costs. A plan ensures that processes are put in place to respond to incidents as and when they arise.
+
+There are three main teams that are usually responsible for these plans:
+
+- Computer security incident response team (CSIRT)
+- Computer emergency response team (CERT)
+- Security operations center (SOC)

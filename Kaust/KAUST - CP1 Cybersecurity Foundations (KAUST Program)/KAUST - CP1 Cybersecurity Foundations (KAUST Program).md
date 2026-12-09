@@ -215,3 +215,19 @@ Business threats are potential events or situations that can negatively impact y
 6. **Developing recovery strategies:** With this information, Immersive Inc. develops strategies to minimize the impact of disruptions. For example, it might set up an alternate supply chain route or a backup data center.
 
 7. **Communication and training:** Finally, Immersive Inc. communicates the findings of the BIA to relevant stakeholders, including employees, and integrates these insights into their broader business continuity plans. It also conducts training sessions to ensure everyone understands their role in these plans.
+
+
+### Recovery Time Objective (RTO)
+Calculating the RTO involves analyzing the business process, understanding the dependencies, and assessing the impact of downtime on operations, finances, and customer service
+
+**Why it's important:** RTO is crucial for prioritizing recovery efforts.
+
+### Maximum Acceptable Outage (MAO)
+The MAO, also known as Maximum Tolerable Downtime (MTD), or Maximum Tolerable Period of Disruption (MTPD), is the total amount of time a service or function can be unavailable before causing significant harm to the business operations or viability. It represents the **absolute threshold for downtime**
+
+
+**Why it's important:** MAO helps in understanding the resilience requirements of the business. It sets a critical limit for recovery planning
+
+
+==The RTO for a particular business function should ideally be less than the MAO.==
+

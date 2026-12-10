@@ -231,3 +231,8 @@ The MAO, also known as Maximum Tolerable Downtime (MTD), or Maximum Tolerable Pe
 
 ==The RTO for a particular business function should ideally be less than the MAO.==
 
+
+
+# Cyber for Executives: Common Threats
+
+**Advanced persistent threat (APT)**: An APT is an attack where a hacker is able to gain access to an organization's system and remain undetected.

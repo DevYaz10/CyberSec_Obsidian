@@ -236,3 +236,5 @@ The MAO, also known as Maximum Tolerable Downtime (MTD), or Maximum Tolerable Pe
 # Cyber for Executives: Common Threats
 
 **Advanced persistent threat (APT)**: An APT is an attack where a hacker is able to gain access to an organization's system and remain undetected.
+
+ **Phishing and whaling**: Using communication mediums like email, attackers impersonate legitimate people or organizations to gain money, access, or information. **Whaling** is where phishing is used to target executives exclusively.
